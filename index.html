@@ -1,0 +1,2083 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- ================================================================
+    MÉTADONNÉES
+    ================================================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yadjasso Festival — 7-8 Août 2026 à Ouaouakro, Toumodi. Redécouvrons les danses traditionnelles baoulé. Organisé par la MUDO.">
+
+    <!-- SECURITY -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com; font-src fonts.gstatic.com; img-src 'self' https://images.pexels.com https://*.pexels.com data:; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self';">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="Yadjasso Festival 2026 — Ouaouakro">
+    <meta property="og:description" content="Redécouvrons les danses traditionnelles baoulé. 7-8 Août 2026. Les terres de Ouaouakro, un héritage à préserver.">
+    <meta property="og:image" content="https://images.pexels.com/photos/1194233/pexels-photo-1194233.jpeg?auto=compress&w=1200">
+    <meta property="og:url" content="https://yadjasso-festival.ci">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+
+    <!-- TWITTER CARD -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yadjasso Festival 2026 — Ouaouakro">
+    <meta name="twitter:description" content="Redécouvrons les danses traditionnelles baoulé. 7-8 Août 2026.">
+    <meta name="twitter:image" content="https://images.pexels.com/photos/1194233/pexels-photo-1194233.jpeg?auto=compress&w=1200">
+
+    <!-- CANONICAL -->
+    <link rel="canonical" href="https://yadjasso-festival.ci">
+
+    <!-- FAVICON -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥁</text></svg>">
+
+    <title>Yadjasso Festival — 7-8 Août 2026 | Ouaouakro, Toumodi</title>
+
+    <!-- ================================================================
+    FONTS — Playfair Display + Montserrat (weights optimisés)
+    ================================================================ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        /* =================================================================
+           VARIABLES CSS
+           ================================================================= */
+        :root {
+            /* Palette */
+            --dark: #462520;
+            --orange: #F49D23;
+            --orange-hover: #e0890f;
+            --red: #D51D1D;
+            --gold: #C8960C;
+            --green: #3D6B3A;
+            --green-hover: #2f5530;
+            --white: #FFFFFF;
+            --bg-alt: #fdf9f5;
+            --text: #462520;
+            --text-light: #5c3a32;
+            --text-muted: #8a7068;
+            --border: #e0d5cc;
+            --gold-bg: rgba(200, 150, 12, 0.12);
+
+            /* Spacing */
+            --section-pad: 3.5rem 1.2rem;
+
+            /* Radius */
+            --radius: 4px;
+
+            /* Shadows */
+            --shadow-sm: 0 4px 16px rgba(244, 157, 35, 0.35);
+            --shadow-md: 0 6px 20px rgba(244, 157, 35, 0.5);
+            --shadow-green: 0 4px 16px rgba(61, 107, 58, 0.3);
+            --shadow-green-hover: 0 6px 20px rgba(61, 107, 58, 0.45);
+            --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.05);
+
+            /* Transitions */
+            --transition: 0.3s ease;
+
+            /* Typographie */
+            --font-display: 'Playfair Display', 'Times New Roman', serif;
+            --font-body: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+        }
+
+        /* =================================================================
+           RESET & BASE
+           ================================================================= */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text);
+            background: var(--white);
+            line-height: 1.65;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* =================================================================
+           TYPOGRAPHIE
+           ================================================================= */
+        h1,
+        h2,
+        .font-display {
+            font-family: var(--font-display);
+            font-weight: 700;
+            letter-spacing: 0.01em;
+        }
+
+        h3,
+        h4 {
+            font-family: var(--font-body);
+            font-weight: 700;
+        }
+
+        .section-label {
+            font-family: var(--font-body);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--orange);
+            margin-bottom: 0.3rem;
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* =================================================================
+           SKIP LINK (accessibilité)
+           ================================================================= */
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 1rem;
+            background: var(--orange);
+            color: var(--white);
+            padding: 10px 16px;
+            border-radius: var(--radius);
+            z-index: 10000;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: top 0.2s;
+        }
+
+        .skip-link:focus {
+            top: 8px;
+        }
+
+        /* =================================================================
+           SÉPARATEUR ENTRE SECTIONS
+           ================================================================= */
+        .section-divider {
+            border: none;
+            border-top: 1px solid #e8e0d8;
+            margin: 0;
+        }
+
+        /* =================================================================
+           BOUTONS GÉNÉRIQUES
+           ================================================================= */
+        .btn {
+            display: inline-block;
+            padding: 13px 28px;
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-family: var(--font-body);
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 0.3px;
+            transition: all var(--transition);
+            cursor: pointer;
+            border: 2px solid transparent;
+            text-align: center;
+            min-width: 200px;
+        }
+
+        .btn:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .btn-primary {
+            background: var(--orange);
+            color: var(--white);
+            border-color: var(--orange);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-primary:hover {
+            background: var(--orange-hover);
+            border-color: var(--orange-hover);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-outline {
+            background: rgba(255, 255, 255, 0.12);
+            color: var(--white);
+            border-color: rgba(255, 255, 255, 0.6);
+            border-width: 3px;
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+        }
+
+        @supports not ((-webkit-backdrop-filter: blur(4px)) or (backdrop-filter: blur(4px))) {
+            .btn-outline {
+                background: rgba(255, 255, 255, 0.2);
+            }
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.22);
+            border-color: var(--white);
+            transform: translateY(-1px);
+        }
+
+        .btn-confirm {
+            background: var(--green);
+            color: var(--white);
+            border-color: var(--green);
+            min-width: auto;
+            padding: 10px 18px;
+            font-size: 0.82rem;
+        }
+
+        .btn-confirm:hover {
+            background: var(--green-hover);
+        }
+
+        .btn-cancel {
+            background: var(--white);
+            color: #666;
+            border-color: var(--border);
+            min-width: auto;
+            padding: 10px 18px;
+            font-size: 0.82rem;
+        }
+
+        .btn-cancel:hover {
+            background: #f5f0e8;
+        }
+
+        /* =================================================================
+           NAVBAR
+           ================================================================= */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(70, 37, 32, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 0 1rem;
+            height: 52px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: background var(--transition), box-shadow var(--transition);
+            border-bottom: 1px solid rgba(200, 150, 12, 0.2);
+        }
+
+        @supports not ((-webkit-backdrop-filter: blur(12px)) or (backdrop-filter: blur(12px))) {
+            .navbar {
+                background: rgba(70, 37, 32, 0.97);
+            }
+        }
+
+        .navbar.scrolled {
+            background: rgba(70, 37, 32, 0.99);
+            box-shadow: 0 2px 24px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1001;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .nav-logo svg {
+            width: 40px;
+            height: 40px;
+            display: block;
+        }
+
+        .nav-logo:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .nav-countdown {
+            color: var(--gold);
+            font-size: 0.75rem;
+            font-weight: 700;
+            font-family: var(--font-body);
+            background: var(--gold-bg);
+            padding: 4px 10px;
+            border-radius: var(--radius);
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+            margin-left: auto;
+            margin-right: 12px;
+        }
+
+        .nav-toggle {
+            background: none;
+            border: none;
+            cursor: pointer;
+            z-index: 1001;
+            padding: 6px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .nav-toggle:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .nav-toggle .bar {
+            display: block;
+            width: 22px;
+            height: 2.5px;
+            background: var(--white);
+            border-radius: 2px;
+            transition: all var(--transition);
+        }
+
+        .nav-toggle.active .bar:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .nav-toggle.active .bar:nth-child(2) {
+            opacity: 0;
+        }
+        .nav-toggle.active .bar:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        .nav-links {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 72%;
+            max-width: 300px;
+            height: 100vh;
+            background: var(--dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+            transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: -8px 0 32px rgba(0, 0, 0, 0.5);
+            border-left: 1px solid rgba(200, 150, 12, 0.25);
+        }
+
+        .nav-links.active {
+            right: 0;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-family: var(--font-body);
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            transition: color var(--transition);
+            position: relative;
+            padding: 4px 0;
+            text-transform: uppercase;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width var(--transition);
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active-section {
+            color: var(--gold);
+        }
+
+        .nav-links a.active-section::after {
+            width: 100%;
+        }
+
+        .nav-links a:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .nav-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 998;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s;
+        }
+
+        .nav-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        /* =================================================================
+           HERO
+           ================================================================= */
+        .hero {
+            position: relative;
+            width: 100%;
+            min-height: 80vh;
+            height: auto;
+            overflow: visible;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            padding: 5rem 0 4rem;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg,
+                    rgba(30, 15, 10, 0.72) 0%,
+                    rgba(50, 25, 18, 0.78) 55%,
+                    rgba(70, 37, 32, 0.94) 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 0 1.2rem;
+            max-width: 500px;
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: var(--red);
+            color: var(--white);
+            font-family: var(--font-body);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            padding: 5px 12px;
+            border-radius: var(--radius);
+            margin-bottom: 1rem;
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            line-height: 0.95;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75), 0 0 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .hero-content h1 .line2 {
+            color: var(--orange);
+            display: block;
+            font-size: 4rem;
+        }
+
+        .hero-slogan {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 400;
+            font-style: italic;
+            margin-bottom: 0.5rem;
+            opacity: 0.9;
+            text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero-date-location {
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            margin-bottom: 1.8rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            flex-wrap: wrap;
+            opacity: 0.9;
+            text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero-ctas {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+        }
+
+        /* Scroll down button */
+        .scroll-down {
+            position: absolute;
+            bottom: 60px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius);
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--white);
+            font-size: 1.2rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: bounce 2s infinite;
+            transition: all var(--transition);
+            text-decoration: none;
+        }
+
+        .scroll-down:hover {
+            background: rgba(255, 255, 255, 0.18);
+            border-color: var(--white);
+        }
+
+        .scroll-down:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-8px); }
+            60% { transform: translateX(-50%) translateY(-4px); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .scroll-down {
+                animation: none;
+            }
+        }
+
+        .hero-bottom-curve {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            z-index: 3;
+            pointer-events: none;
+            line-height: 0;
+        }
+
+        .hero-bottom-curve svg {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* =================================================================
+           SECTION THÈME
+           ================================================================= */
+        .section-theme {
+            background: var(--dark);
+            color: var(--white);
+            padding: var(--section-pad);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section-theme::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                radial-gradient(ellipse at 20% 50%, rgba(244, 157, 35, 0.06) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 50%, rgba(200, 150, 12, 0.05) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .section-theme .theme-label {
+            font-family: var(--font-body);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 1.2rem;
+            position: relative;
+        }
+
+        .section-theme .theme-quote {
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 400;
+            font-style: italic;
+            line-height: 1.5;
+            max-width: 520px;
+            margin: 0 auto 0.8rem;
+            position: relative;
+            color: var(--white);
+        }
+
+        .section-theme .theme-quote::before {
+            content: '« ';
+            color: var(--gold);
+            font-size: 3rem;
+            font-family: var(--font-display);
+            font-style: normal;
+            font-weight: 700;
+            line-height: 0;
+            vertical-align: -0.3em;
+        }
+
+        .section-theme .theme-quote::after {
+            content: ' »';
+            color: var(--gold);
+            font-size: 3rem;
+            font-family: var(--font-display);
+            font-style: normal;
+            font-weight: 700;
+            line-height: 0;
+            vertical-align: -0.3em;
+        }
+
+        .section-theme .theme-edition {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            color: var(--gold);
+            letter-spacing: 1px;
+            font-weight: 500;
+            position: relative;
+        }
+
+        /* =================================================================
+           SECTION À PROPOS
+           ================================================================= */
+        .about {
+            padding: var(--section-pad);
+            background: var(--white);
+            text-align: center;
+        }
+
+        .about-text {
+            max-width: 520px;
+            margin: 0 auto 1.5rem;
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        .about-text strong {
+            color: var(--dark);
+            font-weight: 700;
+        }
+
+        .about-images {
+            display: flex;
+            gap: 1rem;
+            max-width: 520px;
+            margin: 0 auto;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            padding-bottom: 0.5rem;
+        }
+
+        .about-images::-webkit-scrollbar {
+            height: 4px;
+        }
+        .about-images::-webkit-scrollbar-thumb {
+            background: var(--border);
+            border-radius: 4px;
+        }
+
+        .about-img-card {
+            flex: 0 0 auto;
+            width: 140px;
+            text-align: center;
+            scroll-snap-align: start;
+        }
+
+        .about-img-card img {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            transition: border-color var(--transition);
+        }
+
+        .about-img-card img:hover {
+            border-color: var(--orange);
+        }
+
+        .about-img-card .caption {
+            font-family: var(--font-body);
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-top: 0.4rem;
+            letter-spacing: 0.3px;
+        }
+
+        /* =================================================================
+           SECTION AGENDA
+           ================================================================= */
+        .agenda {
+            padding: var(--section-pad);
+            background: var(--bg-alt);
+            text-align: center;
+        }
+
+        .agenda-location {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .agenda-tabs {
+            display: inline-flex;
+            gap: 0;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+        }
+
+        .agenda-tab {
+            padding: 9px 20px;
+            cursor: pointer;
+            font-family: var(--font-body);
+            font-weight: 700;
+            font-size: 0.82rem;
+            border: none;
+            background: var(--white);
+            color: #999;
+            transition: all var(--transition);
+            letter-spacing: 0.3px;
+        }
+
+        .agenda-tab:focus-visible {
+            outline: 3px solid var(--orange);
+            outline-offset: -3px;
+        }
+
+        .agenda-tab.active {
+            background: var(--orange);
+            color: var(--white);
+        }
+
+        .agenda-tab:hover:not(.active) {
+            color: var(--orange);
+        }
+
+        .agenda-content {
+            display: none;
+            text-align: left;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        .agenda-content.active {
+            display: block;
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 0.8rem;
+            padding: 0.9rem 0;
+            border-bottom: 1px dashed var(--border);
+            align-items: flex-start;
+        }
+
+        .timeline-item:last-child {
+            border-bottom: none;
+        }
+
+        .timeline-time {
+            background: var(--orange);
+            color: var(--white);
+            font-family: var(--font-body);
+            font-weight: 700;
+            font-size: 0.7rem;
+            padding: 4px 8px;
+            border-radius: var(--radius);
+            white-space: nowrap;
+            min-width: 58px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .timeline-info h4 {
+            font-size: 0.95rem;
+            color: var(--dark);
+            font-weight: 700;
+            margin-bottom: 1px;
+        }
+
+        .timeline-info p {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+
+        /* =================================================================
+           SECTION GALERIE
+           ================================================================= */
+        .gallery {
+            padding: var(--section-pad);
+            background: var(--white);
+            text-align: center;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.6rem;
+            max-width: 520px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            aspect-ratio: 1;
+            cursor: pointer;
+            position: relative;
+            border: 1px solid var(--border);
+            transition: border-color var(--transition);
+        }
+
+        .gallery-item:focus-visible {
+            outline: 3px solid var(--orange);
+            outline-offset: 2px;
+        }
+
+        .gallery-item:hover {
+            border-color: var(--orange);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.06);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+            color: var(--white);
+            font-family: var(--font-body);
+            font-size: 0.7rem;
+            font-weight: 500;
+            padding: 1.2rem 0.5rem 0.5rem;
+            pointer-events: none;
+        }
+
+        /* =================================================================
+           LIGHTBOX (dialog accessible)
+           ================================================================= */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox img {
+            max-width: 90vw;
+            max-height: 70vh;
+            object-fit: contain;
+            border-radius: var(--radius);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: var(--white);
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius);
+            font-size: 1.3rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background var(--transition);
+        }
+
+        .lightbox-close:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .lightbox-close:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .lightbox-nav {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .lightbox-nav button {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: var(--white);
+            padding: 10px 18px;
+            border-radius: var(--radius);
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: background var(--transition);
+        }
+
+        .lightbox-nav button:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .lightbox-nav button:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        /* =================================================================
+           SECTION PARTENAIRES
+           ================================================================= */
+        .partenaires {
+            padding: var(--section-pad);
+            background: var(--bg-alt);
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .partenaires-track {
+            display: flex;
+            gap: 1rem;
+            width: max-content;
+            animation: scrollPartners 20s linear infinite;
+        }
+
+        .partenaires-track.paused {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollPartners {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .partenaires-track {
+                animation: none;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                width: 100%;
+            }
+        }
+
+        .partenaire-slot {
+            flex: 0 0 auto;
+            width: 130px;
+            height: 85px;
+            background: #fafafa;
+            border: 2px dashed #ddd;
+            border-radius: var(--radius);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            transition: border-color var(--transition);
+            padding: 0.5rem;
+        }
+
+        .partenaire-slot:hover {
+            border-color: var(--orange);
+        }
+
+        .partenaire-slot svg {
+            width: 32px;
+            height: 32px;
+            opacity: 0.4;
+        }
+
+        .partenaire-slot .slot-text {
+            font-family: var(--font-body);
+            font-size: 0.6rem;
+            color: #b0a090;
+            letter-spacing: 0.3px;
+        }
+
+        .partenaires-cta {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-top: 1.5rem;
+        }
+
+        .partenaires-cta a {
+            color: var(--orange);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .partenaires-cta a:hover {
+            text-decoration: underline;
+        }
+
+        .partenaires-cta a:focus-visible {
+            outline: 3px solid var(--orange);
+            outline-offset: 2px;
+        }
+
+        /* =================================================================
+           SECTION CONTACT
+           ================================================================= */
+        .contact {
+            padding: var(--section-pad);
+            background: var(--bg-alt);
+            text-align: center;
+        }
+
+        .contact-form-wrapper {
+            max-width: 480px;
+            margin: 0 auto;
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 1.8rem;
+            box-shadow: var(--shadow-card);
+            border: 1px solid var(--border);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+            text-align: left;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .form-group label {
+            font-weight: 700;
+            font-size: 0.8rem;
+            color: var(--dark);
+            letter-spacing: 0.3px;
+        }
+
+        .form-group label .optional {
+            font-weight: 400;
+            color: #999;
+            font-size: 0.7rem;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 11px 14px;
+            border: 2px solid var(--border);
+            border-radius: var(--radius);
+            font-size: 0.9rem;
+            font-family: var(--font-body);
+            background: var(--white);
+            color: var(--text);
+            transition: border-color var(--transition);
+            resize: vertical;
+        }
+
+        .form-group input:focus-visible,
+        .form-group textarea:focus-visible,
+        .form-group select:focus-visible {
+            outline: none;
+            border-color: var(--orange);
+        }
+
+        .form-group textarea {
+            min-height: 110px;
+        }
+
+        .honeypot {
+            position: absolute;
+            left: -9999px;
+            top: -9999px;
+            opacity: 0;
+            height: 0;
+            width: 0;
+            z-index: -1;
+        }
+
+        .btn-whatsapp {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: var(--green);
+            color: var(--white);
+            padding: 13px 20px;
+            border: none;
+            border-radius: var(--radius);
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            letter-spacing: 0.3px;
+            transition: all var(--transition);
+            box-shadow: var(--shadow-green);
+            width: 100%;
+            margin-top: 0.5rem;
+        }
+
+        .btn-whatsapp:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .btn-whatsapp:hover {
+            background: var(--green-hover);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-green-hover);
+        }
+
+        /* =================================================================
+           MODAL WHATSAPP
+           ================================================================= */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 3000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 1.8rem 1.3rem;
+            max-width: 380px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .modal h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
+            color: var(--dark);
+        }
+
+        .modal p {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 1.2rem;
+            line-height: 1.5;
+        }
+
+        .modal .modal-fallback {
+            font-size: 0.75rem;
+            color: #999;
+            margin-top: 0.8rem;
+        }
+
+        .modal-buttons {
+            display: flex;
+            gap: 0.6rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* =================================================================
+           FOOTER
+           ================================================================= */
+        .footer {
+            background: var(--dark);
+            color: var(--white);
+            padding: 2rem 1.2rem 1.2rem;
+            text-align: center;
+        }
+
+        .footer-brand {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 0.4rem;
+        }
+
+        .footer-brand span {
+            color: var(--orange);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 1.2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 500;
+            transition: color var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        .footer-links a:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 0.8rem;
+            justify-content: center;
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-social a {
+            width: 36px;
+            height: 36px;
+            border-radius: var(--radius);
+            background: rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: background var(--transition);
+        }
+
+        .footer-social a:hover {
+            background: var(--orange);
+        }
+
+        .footer-social a:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .footer-social svg {
+            width: 18px;
+            height: 18px;
+            fill: var(--white);
+        }
+
+        .footer-address {
+            font-size: 0.78rem;
+            color: #ccc;
+            margin-bottom: 0.5rem;
+            line-height: 1.5;
+        }
+
+        .footer-map-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 0.78rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+            padding: 8px 14px;
+            border: 1px solid rgba(200, 150, 12, 0.3);
+            border-radius: var(--radius);
+            transition: all var(--transition);
+        }
+
+        .footer-map-link:hover {
+            background: rgba(200, 150, 12, 0.1);
+            border-color: var(--gold);
+        }
+
+        .footer-map-link:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1rem;
+            font-size: 0.7rem;
+            color: #999;
+        }
+
+        /* =================================================================
+           BOUTON RETOUR EN HAUT
+           ================================================================= */
+        .back-to-top {
+            position: fixed;
+            bottom: 16px;
+            right: 16px;
+            width: 40px;
+            height: 40px;
+            background: var(--orange);
+            color: var(--white);
+            border: none;
+            border-radius: var(--radius);
+            font-size: 1.2rem;
+            cursor: pointer;
+            z-index: 900;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity var(--transition), transform var(--transition);
+            box-shadow: 0 3px 12px rgba(244, 157, 35, 0.4);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .back-to-top:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* =================================================================
+           MEDIA QUERIES
+           ================================================================= */
+        @media (max-width: 359px) {
+            .nav-countdown {
+                display: none;
+            }
+        }
+
+        @media (min-width: 600px) {
+            .hero-content h1 {
+                font-size: 3.8rem;
+            }
+            .hero-content h1 .line2 {
+                font-size: 4.6rem;
+            }
+            .hero-slogan {
+                font-size: 1.1rem;
+            }
+            .hero-ctas {
+                flex-direction: row;
+                justify-content: center;
+            }
+            .btn {
+                min-width: auto;
+            }
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 0.8rem;
+                max-width: 600px;
+            }
+            .section-title {
+                font-size: 2.4rem;
+            }
+            .about-images {
+                gap: 1.5rem;
+                overflow-x: visible;
+                justify-content: center;
+            }
+            .about-img-card {
+                width: 160px;
+            }
+            .about-img-card img {
+                width: 160px;
+                height: 160px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .nav-toggle {
+                display: none;
+            }
+            .nav-links {
+                position: static;
+                flex-direction: row;
+                height: auto;
+                width: auto;
+                max-width: none;
+                background: transparent;
+                box-shadow: none;
+                border-left: none;
+                gap: 1.5rem;
+            }
+            .nav-links a {
+                font-size: 0.8rem;
+            }
+            .nav-overlay {
+                display: none;
+            }
+            .navbar {
+                padding: 0 2rem;
+            }
+            .nav-countdown {
+                margin-left: 0;
+                margin-right: 0;
+                order: 1;
+            }
+            .nav-links {
+                order: 2;
+            }
+            .hero-content {
+                max-width: 600px;
+            }
+            .gallery-grid {
+                max-width: 750px;
+                gap: 1rem;
+            }
+            .section-title {
+                font-size: 2.8rem;
+            }
+            .about-images {
+                max-width: 600px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================================================================
+    SKIP LINK
+    ================================================================ -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- ================================================================
+    NAVBAR
+    ================================================================ -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+        <a href="#hero" class="nav-logo" aria-label="Yadjasso Festival — Retour à l'accueil">
+            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" role="img">
+                <rect width="40" height="40" rx="4" fill="var(--orange)"/>
+                <text x="20" y="28" text-anchor="middle" font-family="'Playfair Display', serif" font-weight="700" font-size="22" fill="#462520">YF</text>
+            </svg>
+        </a>
+        <span class="nav-countdown" id="navCountdown" aria-live="polite">J-47</span>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <ul class="nav-links" id="navLinks" role="menubar">
+            <li role="none"><a href="#theme" data-nav role="menuitem">Thème</a></li>
+            <li role="none"><a href="#about" data-nav role="menuitem">À propos</a></li>
+            <li role="none"><a href="#agenda" data-nav role="menuitem">Agenda</a></li>
+            <li role="none"><a href="#gallery" data-nav role="menuitem">Galerie</a></li>
+            <li role="none"><a href="#partenaires" data-nav role="menuitem">Partenaires</a></li>
+            <li role="none"><a href="#contact" data-nav role="menuitem">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+    <!-- ================================================================
+    CONTENU PRINCIPAL
+    ================================================================ -->
+    <main id="main-content">
+
+        <!-- ============================================================
+        HERO
+        ============================================================ -->
+        <section class="hero" id="hero" aria-label="Accueil">
+            <div class="hero-bg">
+                <img src="https://images.pexels.com/photos/1194233/pexels-photo-1194233.jpeg?auto=compress&w=1200"
+                srcset="https://images.pexels.com/photos/1194233/pexels-photo-1194233.jpeg?auto=compress&w=600 600w,
+                https://images.pexels.com/photos/1194233/pexels-photo-1194233.jpeg?auto=compress&w=1200 1200w"
+                sizes="100vw"
+                alt="Danse traditionnelle africaine"
+                fetchpriority="high">
+            </div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="hero-content">
+                <span class="hero-tag">Édition 2026</span>
+                <h1>Yadjasso<br><span class="line2">Festival</span></h1>
+                <p class="hero-slogan">Redécouvrons les danses traditionnelles baoulé</p>
+                <p class="hero-date-location">
+                    📅 7 - 8 Août 2026 &nbsp;|&nbsp; 📍 Ouaouakro, Toumodi
+                </p>
+                <div class="hero-ctas">
+                    <a href="#agenda" class="btn btn-primary">Voir le programme</a>
+                    <a href="#contact" class="btn btn-outline">Nous contacter</a>
+                </div>
+            </div>
+            <!-- Scroll down button -->
+            <a href="#theme" class="scroll-down" aria-label="Défiler vers le bas">↓</a>
+            <div class="hero-bottom-curve" aria-hidden="true">
+                <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                    <path d="M0,35 C360,100 1080,100 1440,35 L1440,100 L0,100 Z" fill="#462520"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION THÈME
+        ============================================================ -->
+        <section class="section-theme" id="theme" aria-labelledby="theme-heading">
+            <p class="theme-label">Thème de l'édition 2026</p>
+            <h2 id="theme-heading" class="theme-quote">Les terres de Ouaouakro, un héritage à préserver</h2>
+            <p class="theme-edition">— Édition 2026</p>
+        </section>
+
+        <hr class="section-divider" aria-hidden="true">
+
+        <!-- ============================================================
+        SECTION À PROPOS
+        ============================================================ -->
+        <section class="about" id="about" aria-labelledby="about-heading">
+            <p class="section-label">À Propos</p>
+            <h2 class="section-title" id="about-heading">Yadjasso Festival</h2>
+            <p class="about-text">
+                Un festival annuel ayant pour mission de valoriser et promouvoir les danses traditionnelles baoulé.
+                Le festival se déroule à <strong>Ouaouakro</strong>, dans la région du Bélier, au cœur de la Côte d'Ivoire.
+            </p>
+            <p class="about-text">
+                Le festival est organisé par la <strong>MUDO, Mutuelle de Développement de Ouaouakro</strong>.
+            </p>
+            <div class="about-images" aria-label="Images illustratives du festival">
+                <div class="about-img-card">
+                    <img src="https://images.pexels.com/photos/1703314/pexels-photo-1703314.jpeg?auto=compress&w=300"
+                    alt="Danse Baoulé" loading="lazy">
+                    <p class="caption">Danse Baoulé</p>
+                </div>
+                <div class="about-img-card">
+                    <img src="https://images.pexels.com/photos/2242633/pexels-photo-2242633.jpeg?auto=compress&w=300"
+                    alt="Cérémonie traditionnelle" loading="lazy">
+                    <p class="caption">Cérémonie</p>
+                </div>
+                <div class="about-img-card">
+                    <img src="https://images.pexels.com/photos/2374645/pexels-photo-2374645.jpeg?auto=compress&w=300"
+                    alt="Tambour Parleur" loading="lazy">
+                    <p class="caption">Tambour Parleur</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider" aria-hidden="true">
+
+        <!-- ============================================================
+        SECTION AGENDA
+        ============================================================ -->
+        <section class="agenda" id="agenda" aria-labelledby="agenda-heading">
+            <p class="section-label">Programme</p>
+            <h2 class="section-title" id="agenda-heading">Agenda du Festival</h2>
+            <p class="agenda-location">
+                📍 Place publique de Ouaouakro
+            </p>
+            <div class="agenda-tabs" role="tablist" aria-label="Jours du festival">
+                <button class="agenda-tab active" data-day="1" role="tab" aria-selected="true" aria-controls="day1">Jour 1 · 7 Août</button>
+                <button class="agenda-tab" data-day="2" role="tab" aria-selected="false" aria-controls="day2">Jour 2 · 8 Août</button>
+            </div>
+            <div class="agenda-content active" id="day1" role="tabpanel">
+                <div class="timeline-item">
+                    <span class="timeline-time">08:00</span><div class="timeline-info"><h4>Cérémonie d'ouverture</h4><p>Lancement officiel du festival</p></div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-time">09:00</span><div class="timeline-info"><h4>Allocutions</h4><p>Discours des autorités et partenaires</p></div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-time">10:30</span><div class="timeline-info"><h4>Panels</h4><p>Échanges autour des traditions baoulé</p></div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-time">14:00</span><div class="timeline-info"><h4>Danse 1</h4><p>Première prestation de danse traditionnelle</p></div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-time">16:00</span><div class="timeline-info"><h4>Arbre à palabre</h4><p>Moment d'échange et de partage</p></div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-time">18:00</span><div class="timeline-info"><h4>Contes</h4><p>Veillée de contes traditionnels</p></div>
+                </div>
+            </div>
+            <div class="agenda-content" id="day2" role="tabpanel">
+                <div class="timeline-item">
+                    <span class="timeline-time">09:00</span><div class="timeline-info"><h4>Panel</h4><p>Conférence et discussions</p></div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-time">11:00</span><div class="timeline-info"><h4>Séance de soins médicaux</h4><p>Consultations gratuites</p></div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-time">14:00</span><div class="timeline-info"><h4>Danse 2</h4><p>Deuxième prestation traditionnelle</p></div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-time">16:00</span><div class="timeline-info"><h4>Danse 3</h4><p>Troisième prestation de danse</p></div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-time">19:00</span><div class="timeline-info"><h4>Concert géant</h4><p>Clôture en apothéose</p></div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider" aria-hidden="true">
+
+        <!-- ============================================================
+        SECTION GALERIE
+        ============================================================ -->
+        <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+            <p class="section-label">Galerie</p>
+            <h2 class="section-title" id="gallery-heading">Moments forts</h2>
+            <div class="gallery-grid" id="galleryGrid" role="list">
+                <div class="gallery-item" data-fullsrc="https://images.pexels.com/photos/1194233/pexels-photo-1194233.jpeg?auto=compress&w=1200" tabindex="0" role="listitem" aria-label="Danse traditionnelle — agrandir">
+                    <img src="https://images.pexels.com/photos/1194233/pexels-photo-1194233.jpeg?auto=compress&w=400"
+                    srcset="https://images.pexels.com/photos/1194233/pexels-photo-1194233.jpeg?auto=compress&w=400 400w,
+                    https://images.pexels.com/photos/1194233/pexels-photo-1194233.jpeg?auto=compress&w=800 800w"
+                    sizes="(max-width: 600px) 50vw, 33vw" alt="Danse traditionnelle" loading="lazy">
+                    <span class="gallery-caption">Danse traditionnelle</span>
+                </div>
+                <div class="gallery-item" data-fullsrc="https://images.pexels.com/photos/1703314/pexels-photo-1703314.jpeg?auto=compress&w=1200" tabindex="0" role="listitem" aria-label="Tambour — agrandir">
+                    <img src="https://images.pexels.com/photos/1703314/pexels-photo-1703314.jpeg?auto=compress&w=400"
+                    srcset="https://images.pexels.com/photos/1703314/pexels-photo-1703314.jpeg?auto=compress&w=400 400w,
+                    https://images.pexels.com/photos/1703314/pexels-photo-1703314.jpeg?auto=compress&w=800 800w"
+                    sizes="(max-width: 600px) 50vw, 33vw" alt="Tambour" loading="lazy">
+                    <span class="gallery-caption">Tambour</span>
+                </div>
+                <div class="gallery-item" data-fullsrc="https://images.pexels.com/photos/2242633/pexels-photo-2242633.jpeg?auto=compress&w=1200" tabindex="0" role="listitem" aria-label="Cérémonie — agrandir">
+                    <img src="https://images.pexels.com/photos/2242633/pexels-photo-2242633.jpeg?auto=compress&w=400"
+                    srcset="https://images.pexels.com/photos/2242633/pexels-photo-2242633.jpeg?auto=compress&w=400 400w,
+                    https://images.pexels.com/photos/2242633/pexels-photo-2242633.jpeg?auto=compress&w=800 800w"
+                    sizes="(max-width: 600px) 50vw, 33vw" alt="Cérémonie" loading="lazy">
+                    <span class="gallery-caption">Cérémonie</span>
+                </div>
+                <div class="gallery-item" data-fullsrc="https://images.pexels.com/photos/2374645/pexels-photo-2374645.jpeg?auto=compress&w=1200" tabindex="0" role="listitem" aria-label="Performance — agrandir">
+                    <img src="https://images.pexels.com/photos/2374645/pexels-photo-2374645.jpeg?auto=compress&w=400"
+                    srcset="https://images.pexels.com/photos/2374645/pexels-photo-2374645.jpeg?auto=compress&w=400 400w,
+                    https://images.pexels.com/photos/2374645/pexels-photo-2374645.jpeg?auto=compress&w=800 800w"
+                    sizes="(max-width: 600px) 50vw, 33vw" alt="Performance" loading="lazy">
+                    <span class="gallery-caption">Performance</span>
+                </div>
+                <div class="gallery-item" data-fullsrc="https://images.pexels.com/photos/1453020/pexels-photo-1453020.jpeg?auto=compress&w=1200" tabindex="0" role="listitem" aria-label="Danse collective — agrandir">
+                    <img src="https://images.pexels.com/photos/1453020/pexels-photo-1453020.jpeg?auto=compress&w=400"
+                    srcset="https://images.pexels.com/photos/1453020/pexels-photo-1453020.jpeg?auto=compress&w=400 400w,
+                    https://images.pexels.com/photos/1453020/pexels-photo-1453020.jpeg?auto=compress&w=800 800w"
+                    sizes="(max-width: 600px) 50vw, 33vw" alt="Danse collective" loading="lazy">
+                    <span class="gallery-caption">Danse collective</span>
+                </div>
+                <div class="gallery-item" data-fullsrc="https://images.pexels.com/photos/1763067/pexels-photo-1763067.jpeg?auto=compress&w=1200" tabindex="0" role="listitem" aria-label="Instruments — agrandir">
+                    <img src="https://images.pexels.com/photos/1763067/pexels-photo-1763067.jpeg?auto=compress&w=400"
+                    srcset="https://images.pexels.com/photos/1763067/pexels-photo-1763067.jpeg?auto=compress&w=400 400w,
+                    https://images.pexels.com/photos/1763067/pexels-photo-1763067.jpeg?auto=compress&w=800 800w"
+                    sizes="(max-width: 600px) 50vw, 33vw" alt="Instruments traditionnels" loading="lazy">
+                    <span class="gallery-caption">Instruments</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        LIGHTBOX (dialog accessible)
+        ============================================================ -->
+        <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse d'image" aria-hidden="true">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Fermer la visionneuse">✕</button>
+            <img src="" alt="" id="lightboxImg">
+            <div class="lightbox-nav">
+                <button id="lightboxPrev" aria-label="Image précédente">←</button>
+                <button id="lightboxNext" aria-label="Image suivante">→</button>
+            </div>
+        </div>
+
+        <hr class="section-divider" aria-hidden="true">
+
+        <!-- ============================================================
+        SECTION PARTENAIRES — Auto-scroll infini
+        ============================================================ -->
+        <section class="partenaires" id="partenaires" aria-labelledby="partenaires-heading">
+            <p class="section-label">Partenaires</p>
+            <h2 class="section-title" id="partenaires-heading">Ils nous soutiennent</h2>
+            <div id="partenairesScroll" aria-label="Partenaires du festival" style="overflow:hidden;">
+                <div class="partenaires-track" id="partenairesTrack">
+                    <!-- Set 1 -->
+                    <div class="partenaire-slot"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="4" fill="#ddd"/><path d="M16 8l-8 14h16L16 8z" fill="#bbb"/></svg><span class="slot-text">Votre logo ici</span></div>
+                    <div class="partenaire-slot"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="4" fill="#ddd"/><path d="M16 8l-8 14h16L16 8z" fill="#bbb"/></svg><span class="slot-text">Votre logo ici</span></div>
+                    <div class="partenaire-slot"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="4" fill="#ddd"/><path d="M16 8l-8 14h16L16 8z" fill="#bbb"/></svg><span class="slot-text">Votre logo ici</span></div>
+                    <div class="partenaire-slot"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="4" fill="#ddd"/><path d="M16 8l-8 14h16L16 8z" fill="#bbb"/></svg><span class="slot-text">Votre logo ici</span></div>
+                    <!-- Set 2 (clone pour boucle infinie) -->
+                    <div class="partenaire-slot"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="4" fill="#ddd"/><path d="M16 8l-8 14h16L16 8z" fill="#bbb"/></svg><span class="slot-text">Votre logo ici</span></div>
+                    <div class="partenaire-slot"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="4" fill="#ddd"/><path d="M16 8l-8 14h16L16 8z" fill="#bbb"/></svg><span class="slot-text">Votre logo ici</span></div>
+                    <div class="partenaire-slot"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="4" fill="#ddd"/><path d="M16 8l-8 14h16L16 8z" fill="#bbb"/></svg><span class="slot-text">Votre logo ici</span></div>
+                    <div class="partenaire-slot"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="4" fill="#ddd"/><path d="M16 8l-8 14h16L16 8z" fill="#bbb"/></svg><span class="slot-text">Votre logo ici</span></div>
+                </div>
+            </div>
+            <p class="partenaires-cta">Intéressé ? <a href="#contact">Contactez-nous</a></p>
+        </section>
+
+        <hr class="section-divider" aria-hidden="true">
+
+        <!-- ============================================================
+        SECTION CONTACT
+        ============================================================ -->
+        <section class="contact" id="contact" aria-labelledby="contact-heading">
+            <p class="section-label">Contact</p>
+            <h2 class="section-title" id="contact-heading">Nous écrire</h2>
+            <div class="contact-form-wrapper">
+                <form class="contact-form" id="contactForm" novalidate>
+                    <input type="text" name="honeypot" class="honeypot" autocomplete="off" tabindex="-1" aria-hidden="true">
+                    <div class="form-group">
+                        <label for="name">Nom complet <span aria-hidden="true">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Votre nom" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Téléphone <span class="optional">(optionnel)</span></label>
+                        <input type="tel" id="phone" name="phone" placeholder="+225 XX XX XX XX XX">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet <span aria-hidden="true">*</span></label>
+                        <select id="subject" name="subject" required aria-required="true">
+                            <option value="">Choisir un sujet...</option>
+                            <option value="info">Information générale</option>
+                            <option value="benevolat">Bénévolat</option>
+                            <option value="presse">Presse</option>
+                            <option value="partenariat">Partenariat</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message <span aria-hidden="true">*</span></label>
+                        <textarea id="message" name="message" placeholder="Votre message..." required aria-required="true"></textarea>
+                    </div>
+                    <button type="submit" class="btn-whatsapp">💬 Envoyer via WhatsApp</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================================================================
+    MODAL WHATSAPP
+    ================================================================ -->
+    <div class="modal-overlay" id="whatsappModal" role="dialog" aria-modal="true" aria-label="Confirmation WhatsApp" aria-hidden="true">
+        <div class="modal">
+            <h3>Envoyer via WhatsApp</h3>
+            <p>Vous allez être redirigé vers WhatsApp pour envoyer votre message.</p>
+            <div class="modal-buttons">
+                <button class="btn btn-confirm" id="modalConfirm">Continuer</button>
+                <button class="btn btn-cancel" id="modalCancel">Annuler</button>
+            </div>
+            <p class="modal-fallback">Pas de WhatsApp ? Appelez-nous au <strong>+225 05 55 59 48 59</strong></p>
+        </div>
+    </div>
+
+    <!-- ================================================================
+    FOOTER
+    ================================================================ -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-brand">YADJASSO <span>FESTIVAL</span></div>
+        <div class="footer-links">
+            <a href="#theme">Thème</a>
+            <a href="#about">À propos</a>
+            <a href="#agenda">Agenda</a>
+            <a href="#gallery">Galerie</a>
+            <a href="#partenaires">Partenaires</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+            <a href="#" aria-label="Facebook" rel="noopener noreferrer"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg></a>
+            <a href="#" aria-label="Instagram" rel="noopener noreferrer"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+            <a href="#" aria-label="WhatsApp" rel="noopener noreferrer"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        </div>
+        <p class="footer-address">Ouaouakro, commune de Toumodi — Région du Bélier, Côte d'Ivoire</p>
+        <a href="https://www.google.com/maps?q=Ouaouakro+Toumodi+C%C3%B4te+d%27Ivoire" target="_blank" rel="noopener noreferrer" class="footer-map-link">📍 Voir sur Google Maps</a>
+        <p class="footer-bottom">&copy; 2026 MUDO — Tous droits réservés</p>
+    </footer>
+
+    <!-- ================================================================
+    BOUTON RETOUR EN HAUT
+    ================================================================ -->
+    <button class="back-to-top" id="backToTop" aria-label="Retour en haut de page">↑</button>
+
+    <!-- ================================================================
+    SCRIPTS
+    ================================================================ -->
+    <script>
+        (function() {
+            var CONFIG = {
+                whatsappNumber: '2250555594859',
+                festivalDate: new Date('2026-08-07T00:00:00')
+            };
+
+            var DOM = {
+                navToggle: document.getElementById('navToggle'),
+                navLinks: document.getElementById('navLinks'),
+                navOverlay: document.getElementById('navOverlay'),
+                navbar: document.getElementById('navbar'),
+                navCountdown: document.getElementById('navCountdown'),
+                backToTop: document.getElementById('backToTop'),
+                lightbox: document.getElementById('lightbox'),
+                lightboxImg: document.getElementById('lightboxImg'),
+                lightboxClose: document.getElementById('lightboxClose'),
+                lightboxPrev: document.getElementById('lightboxPrev'),
+                lightboxNext: document.getElementById('lightboxNext'),
+                contactForm: document.getElementById('contactForm'),
+                whatsappModal: document.getElementById('whatsappModal'),
+                modalConfirm: document.getElementById('modalConfirm'),
+                modalCancel: document.getElementById('modalCancel'),
+                partenairesTrack: document.getElementById('partenairesTrack')
+            };
+
+            // ============================================================
+            // COMPTEUR J-XX
+            // ============================================================
+            function updateCountdown() {
+                var now = new Date();
+                var diff = Math.ceil((CONFIG.festivalDate - now) / (1000 * 60 * 60 * 24));
+                var el = DOM.navCountdown;
+                if (diff > 0) el.textContent = 'J-' + diff;
+                else if (diff === 0) el.textContent = "Aujourd'hui !";
+                else el.textContent = '';
+            }
+            updateCountdown();
+            setInterval(updateCountdown, 60 * 60 * 1000);
+
+            // ============================================================
+            // NAVIGATION MOBILE
+            // ============================================================
+            function closeNav() {
+                DOM.navToggle.classList.remove('active');
+                DOM.navLinks.classList.remove('active');
+                DOM.navOverlay.classList.remove('active');
+                DOM.navToggle.setAttribute('aria-expanded', 'false');
+                document.body.style.overflow = '';
+            }
+            function openNav() {
+                DOM.navToggle.classList.add('active');
+                DOM.navLinks.classList.add('active');
+                DOM.navOverlay.classList.add('active');
+                DOM.navToggle.setAttribute('aria-expanded', 'true');
+                document.body.style.overflow = 'hidden';
+            }
+            DOM.navToggle.addEventListener('click', function() {
+                DOM.navLinks.classList.contains('active') ? closeNav() : openNav();
+            });
+            DOM.navOverlay.addEventListener('click', closeNav);
+            document.querySelectorAll('[data-nav]').forEach(function(item) {
+                item.addEventListener('click', closeNav);
+            });
+
+            // ============================================================
+            // SCROLL — Section active + navbar + retour haut
+            // ============================================================
+            var sections = [];
+            document.querySelectorAll('section[id]').forEach(function(s) { sections.push(s); });
+            var navAnchors = document.querySelectorAll('[data-nav]');
+            var ticking = false;
+
+            function updateScrollState() {
+                var current = '';
+                sections.forEach(function(section) {
+                    if (section.getBoundingClientRect().top <= 100) current = section.getAttribute('id');
+                });
+                navAnchors.forEach(function(a) {
+                    a.classList.remove('active-section');
+                    if (a.getAttribute('href') === '#' + current) a.classList.add('active-section');
+                });
+                DOM.navbar.classList.toggle('scrolled', window.scrollY > 50);
+                DOM.backToTop.classList.toggle('visible', window.scrollY > 300);
+                ticking = false;
+            }
+            window.addEventListener('scroll', function() {
+                if (!ticking) { requestAnimationFrame(updateScrollState); ticking = true; }
+            }, { passive: true });
+            DOM.backToTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+            // ============================================================
+            // AGENDA — Onglets
+            // ============================================================
+            var tabs = document.querySelectorAll('.agenda-tab');
+            var contents = document.querySelectorAll('.agenda-content');
+            tabs.forEach(function(tab) {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(function(t) { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+                    contents.forEach(function(c) { c.classList.remove('active'); });
+                    tab.classList.add('active');
+                    tab.setAttribute('aria-selected', 'true');
+                    document.getElementById('day' + tab.getAttribute('data-day')).classList.add('active');
+                });
+            });
+
+            // ============================================================
+            // PARTENAIRES — Pause auto-scroll au toucher/survol
+            // ============================================================
+            if (DOM.partenairesTrack) {
+                var pauseTimeout;
+                function pauseTrack() { DOM.partenairesTrack.classList.add('paused'); }
+                function resumeTrack() {
+                    clearTimeout(pauseTimeout);
+                    pauseTimeout = setTimeout(function() { DOM.partenairesTrack.classList.remove('paused'); }, 2000);
+                }
+                DOM.partenairesTrack.addEventListener('mouseenter', pauseTrack);
+                DOM.partenairesTrack.addEventListener('mouseleave', resumeTrack);
+                DOM.partenairesTrack.addEventListener('touchstart', pauseTrack, { passive: true });
+                DOM.partenairesTrack.addEventListener('touchend', resumeTrack);
+            }
+
+            // ============================================================
+            // GALERIE + LIGHTBOX
+            // ============================================================
+            var galleryItems = document.querySelectorAll('.gallery-item');
+            var sources = [];
+            var currentIndex = 0;
+            var lastFocusedElement = null;
+            galleryItems.forEach(function(item, i) {
+                sources.push(item.getAttribute('data-fullsrc'));
+                item.addEventListener('click', function() { openLightbox(i); });
+                item.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(i); } });
+            });
+            function openLightbox(index) {
+                lastFocusedElement = document.activeElement;
+                currentIndex = index;
+                DOM.lightboxImg.src = sources[currentIndex];
+                DOM.lightbox.classList.add('active');
+                DOM.lightbox.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+                DOM.lightboxClose.focus();
+            }
+            function closeLightbox() {
+                DOM.lightbox.classList.remove('active');
+                DOM.lightbox.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+                if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') lastFocusedElement.focus();
+            }
+            function prevImage() { currentIndex = (currentIndex - 1 + sources.length) % sources.length; DOM.lightboxImg.src = sources[currentIndex]; }
+            function nextImage() { currentIndex = (currentIndex + 1) % sources.length; DOM.lightboxImg.src = sources[currentIndex]; }
+            DOM.lightboxClose.addEventListener('click', closeLightbox);
+            DOM.lightboxPrev.addEventListener('click', prevImage);
+            DOM.lightboxNext.addEventListener('click', nextImage);
+            DOM.lightbox.addEventListener('click', function(e) { if (e.target === DOM.lightbox) closeLightbox(); });
+            document.addEventListener('keydown', function(e) {
+                if (!DOM.lightbox.classList.contains('active')) return;
+                if (e.key === 'Escape') { e.preventDefault(); closeLightbox(); }
+                if (e.key === 'ArrowLeft') { e.preventDefault(); prevImage(); }
+                if (e.key === 'ArrowRight') { e.preventDefault(); nextImage(); }
+                if (e.key === 'Tab') {
+                    var focusable = DOM.lightbox.querySelectorAll('button:not([disabled])');
+                    var first = focusable[0];
+                    var last = focusable[focusable.length - 1];
+                    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+                    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+                }
+            });
+            var touchStartX = 0;
+            DOM.lightbox.addEventListener('touchstart', function(e) { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+            DOM.lightbox.addEventListener('touchend', function(e) { var diff = touchStartX - e.changedTouches[0].screenX; if (Math.abs(diff) > 50) { diff > 0 ? nextImage() : prevImage(); } });
+
+            // ============================================================
+            // CONTACT — Formulaire + Honeypot + Modal WhatsApp (CORRIGÉ)
+            // ============================================================
+            var pendingWhatsappUrl = '';
+            DOM.contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                var honeypot = DOM.contactForm.querySelector('input[name="honeypot"]');
+                if (honeypot && honeypot.value !== '') return;
+                var name = document.getElementById('name').value.trim();
+                var phone = document.getElementById('phone').value.trim();
+                var subject = document.getElementById('subject').value;
+                var message = document.getElementById('message').value.trim();
+                if (!name || !subject || !message) { alert('Veuillez remplir tous les champs obligatoires (Nom, Sujet, Message).'); return; }
+                var subjectLabels = { 'info': 'Information générale', 'benevolat': 'Bénévolat', 'presse': 'Presse', 'partenariat': 'Partenariat', 'autre': 'Autre' };
+                var text = 'Bonjour Yadjasso Festival,%0A%0AJe suis ' + encodeURIComponent(name) + '.%0A';
+                if (phone) text += 'Tél : ' + encodeURIComponent(phone) + '.%0A';
+                text += 'Sujet : ' + (subjectLabels[subject] || subject) + '.%0A%0A' + encodeURIComponent(message);
+                pendingWhatsappUrl = 'https://wa.me/' + CONFIG.whatsappNumber + '?text=' + text;
+                DOM.whatsappModal.classList.add('active');
+                DOM.whatsappModal.setAttribute('aria-hidden', 'false');
+                DOM.modalConfirm.focus();
+            });
+            function closeModal() {
+                DOM.whatsappModal.classList.remove('active');
+                DOM.whatsappModal.setAttribute('aria-hidden', 'true');
+            }
+            DOM.modalConfirm.addEventListener('click', function() {
+                var url = pendingWhatsappUrl; // Sauvegarde AVANT closeModal
+                closeModal();
+                pendingWhatsappUrl = '';
+                if (url) window.open(url, '_blank', 'noopener,noreferrer');
+            });
+            DOM.modalCancel.addEventListener('click', function() { pendingWhatsappUrl = ''; closeModal(); });
+            DOM.whatsappModal.addEventListener('click', function(e) { if (e.target === DOM.whatsappModal) { pendingWhatsappUrl = ''; closeModal(); } });
+            document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && DOM.whatsappModal.classList.contains('active')) { pendingWhatsappUrl = ''; closeModal(); } });
+
+        })();
+    </script>
+</body>
+</html>
